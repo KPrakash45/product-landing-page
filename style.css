@@ -1,1 +1,587 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101313;color:#f5f5ef;font-family:'DM Sans',sans-serif}header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #ffffff12;position:relative;z-index:5}.logo{font:700 24px 'Space Grotesk';color:#fff;text-decoration:none;letter-spacing:-1px}.logo span,.kicker,em{color:#b8e55e}nav{display:flex;gap:34px}nav a{color:#a5aaa7;text-decoration:none;font-size:14px}nav a:hover{color:#fff}.round,.menu{border:1px solid #ffffff24;background:transparent;color:#fff;border-radius:50%;width:38px;height:38px;cursor:pointer}.menu{display:none;border-radius:10px}.hero{min-height:650px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:75px 9%;gap:40px;overflow:hidden;background:radial-gradient(circle at 78% 45%,#364420 0,transparent 34%)}.kicker{font-size:11px;letter-spacing:2px;font-weight:700}.hero h1{font:700 clamp(48px,7vw,88px)/.98 'Space Grotesk';letter-spacing:-5px;margin:22px 0}.hero h1 em{font-style:normal}.lead{color:#a5aaa7;max-width:430px;line-height:1.7}.actions{display:flex;align-items:center;gap:26px;margin:32px 0}.btn{display:inline-block;border:0;border-radius:30px;padding:15px 22px;text-decoration:none;font-weight:700;cursor:pointer}.primary{background:#b8e55e;color:#101313}.primary:hover{background:#d0f982;transform:translateY(-3px)}.btn span{margin-left:14px}.watch{color:#fff;text-decoration:none}.rating{display:flex;gap:12px;align-items:center;color:#999;font-size:12px}.rating strong{color:#b8e55e;letter-spacing:3px}.product-stage{height:470px;position:relative;display:grid;place-items:center}.halo{width:370px;height:370px;border-radius:50%;background:#b8e55e18;box-shadow:0 0 90px #b8e55e2b;animation:pulse 3s infinite}.pods{position:absolute;width:300px;height:280px;filter:drop-shadow(0 30px 25px #0008);animation:float 4s ease-in-out infinite}.case{position:absolute;width:220px;height:155px;border-radius:45px 45px 55px 55px;background:linear-gradient(135deg,#d5d8d0,#747a72);bottom:25px;left:40px;transform:rotate(-9deg)}.case:before{content:'';position:absolute;inset:8px 8px auto;height:58px;border-radius:40px 40px 15px 15px;background:#aeb3aa}.case-light{position:absolute;width:8px;height:8px;border-radius:50%;background:#b8e55e;bottom:16px;left:106px;box-shadow:0 0 12px #b8e55e}.bud{position:absolute;width:52px;height:120px;background:linear-gradient(120deg,#f4f5ed,#787d76);border-radius:40px 38px 25px 25px;z-index:2}.bud:after{content:'';position:absolute;width:21px;height:65px;background:#e9ebe4;bottom:-38px;left:16px;border-radius:0 0 15px 15px}.bud-left{left:45px;top:10px;transform:rotate(-25deg)}.bud-right{right:38px;top:0;transform:rotate(25deg)}.float-tag{position:absolute;background:#ffffff12;border:1px solid #ffffff25;padding:9px 12px;border-radius:10px;font-size:11px;color:#c9cdc6;backdrop-filter:blur(8px)}.tag-one{top:100px;right:5%}.tag-two{bottom:100px;left:0}.trust{display:flex;gap:45px;padding:24px 9%;align-items:center;border-block:1px solid #ffffff12;color:#707772;font-size:12px}.trust strong{color:#6c726c;letter-spacing:2px}.features{padding:115px 9%;text-align:center}.features h2,.story h2,.buy h2{font:700 clamp(35px,5vw,58px) 'Space Grotesk';margin:15px 0 55px;letter-spacing:-2px}.features h2 span,.story h2 span{color:#7d867c}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left}.feature-grid article{padding:30px;border:1px solid #ffffff13;border-radius:18px;transition:.3s}.feature-grid article:hover{transform:translateY(-8px);border-color:#b8e55e66}.feature-icon{width:48px;height:48px;border-radius:14px;background:#b8e52e;color:#16200c;display:grid;place-items:center;font-size:23px}.feature-icon.green{background:#67d8a4}.feature-icon.orange{background:#ffb164}.feature-grid h3{font:700 20px 'Space Grotesk'}.feature-grid p,.story p{color:#9da39d;line-height:1.7;font-size:14px}.story{margin:0 9% 110px;padding:70px 8%;border-radius:25px;background:#191e1b;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}.story h2{margin:15px 0 20px}.story-art{font:700 120px 'Space Grotesk';color:#b8e55e;letter-spacing:-12px}.story-art span{color:#fff}.text-link{color:#b8e55e;text-decoration:none;font-weight:700}.buy{text-align:center;padding:105px 20px;background:#b8e55e;color:#101313}.buy .kicker{color:#426218}.buy h2{margin-bottom:12px}.buy p{margin-bottom:30px}.buy .primary{background:#101313;color:#fff}.buy .primary:hover{background:#242d20}footer{padding:30px 6%;display:flex;justify-content:space-between;color:#7d847e;font-size:12px}footer strong{color:#fff;font-size:18px}footer a{color:#b8e55e;text-decoration:none}#toast{position:fixed;bottom:25px;right:25px;background:#b8e55e;color:#101313;padding:14px 18px;border-radius:12px;font-weight:700;opacity:0;transform:translateY(15px);transition:.3s;z-index:8}#toast.show{opacity:1;transform:none}@keyframes float{50%{transform:translateY(-18px) rotate(2deg)}}@keyframes pulse{50%{transform:scale(1.08);opacity:.7}}@media(max-width:700px){header{padding:0 5%}nav{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding:70px 7%;text-align:center}.lead{margin:auto}.actions,.rating{justify-content:center}.product-stage{height:370px}.trust{gap:18px;flex-wrap:wrap;justify-content:center}.features{padding:80px 7%}.feature-grid,.story{grid-template-columns:1fr}.story{margin:0 5% 70px;padding:40px 8%}.story-art{font-size:70px;text-align:center}.buy{padding:80px 15px}footer{flex-wrap:wrap;gap:18px}}
+```css
+/* Universal Reset */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #101313;
+    color: #f5f5ef;
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+/* Header */
+header {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6%;
+    border-bottom: 1px solid #ffffff12;
+    position: relative;
+    z-index: 5;
+}
+
+
+/* Logo */
+.logo {
+    font: 700 24px 'Space Grotesk';
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span,
+.kicker,
+em {
+    color: #b8e55e;
+}
+
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 34px;
+}
+
+nav a {
+    color: #a5aaa7;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+
+/* Buttons */
+.round,
+.menu {
+    border: 1px solid #ffffff24;
+    background: transparent;
+    color: #fff;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+}
+
+.menu {
+    display: none;
+    border-radius: 10px;
+}
+
+
+/* Hero Section */
+.hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 75px 9%;
+    gap: 40px;
+    overflow: hidden;
+    background: radial-gradient(
+        circle at 78% 45%,
+        #364420 0,
+        transparent 34%
+    );
+}
+
+
+/* Kicker */
+.kicker {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+
+/* Hero Heading */
+.hero h1 {
+    font: 700 clamp(48px, 7vw, 88px)/.98 'Space Grotesk';
+    letter-spacing: -5px;
+    margin: 22px 0;
+}
+
+.hero h1 em {
+    font-style: normal;
+}
+
+
+/* Hero Description */
+.lead {
+    color: #a5aaa7;
+    max-width: 430px;
+    line-height: 1.7;
+}
+
+
+/* Action Buttons */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin: 32px 0;
+}
+
+.btn {
+    display: inline-block;
+    border: 0;
+    border-radius: 30px;
+    padding: 15px 22px;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.primary {
+    background: #b8e55e;
+    color: #101313;
+}
+
+.primary:hover {
+    background: #d0f982;
+    transform: translateY(-3px);
+}
+
+.btn span {
+    margin-left: 14px;
+}
+
+.watch {
+    color: #fff;
+    text-decoration: none;
+}
+
+
+/* Rating */
+.rating {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    color: #999;
+    font-size: 12px;
+}
+
+.rating strong {
+    color: #b8e55e;
+    letter-spacing: 3px;
+}
+
+
+/* Product Stage */
+.product-stage {
+    height: 470px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+
+/* Halo Effect */
+.halo {
+    width: 370px;
+    height: 370px;
+    border-radius: 50%;
+    background: #b8e55e18;
+    box-shadow: 0 0 90px #b8e55e2b;
+    animation: pulse 3s infinite;
+}
+
+
+/* Earbuds */
+.pods {
+    position: absolute;
+    width: 300px;
+    height: 280px;
+    filter: drop-shadow(0 30px 25px #0008);
+    animation: float 4s ease-in-out infinite;
+}
+
+
+/* Charging Case */
+.case {
+    position: absolute;
+    width: 220px;
+    height: 155px;
+    border-radius: 45px 45px 55px 55px;
+    background: linear-gradient(135deg, #d5d8d0, #747a72);
+    bottom: 25px;
+    left: 40px;
+    transform: rotate(-9deg);
+}
+
+.case:before {
+    content: '';
+    position: absolute;
+    inset: 8px 8px auto;
+    height: 58px;
+    border-radius: 40px 40px 15px 15px;
+    background: #aeb3aa;
+}
+
+
+/* Case Light */
+.case-light {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #b8e55e;
+    bottom: 16px;
+    left: 106px;
+    box-shadow: 0 0 12px #b8e55e;
+}
+
+
+/* Earbuds Design */
+.bud {
+    position: absolute;
+    width: 52px;
+    height: 120px;
+    background: linear-gradient(120deg, #f4f5ed, #787d76);
+    border-radius: 40px 38px 25px 25px;
+    z-index: 2;
+}
+
+.bud:after {
+    content: '';
+    position: absolute;
+    width: 21px;
+    height: 65px;
+    background: #e9ebe4;
+    bottom: -38px;
+    left: 16px;
+    border-radius: 0 0 15px 15px;
+}
+
+.bud-left {
+    left: 45px;
+    top: 10px;
+    transform: rotate(-25deg);
+}
+
+.bud-right {
+    right: 38px;
+    top: 0;
+    transform: rotate(25deg);
+}
+
+
+/* Floating Tags */
+.float-tag {
+    position: absolute;
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    padding: 9px 12px;
+    border-radius: 10px;
+    font-size: 11px;
+    color: #c9cdc6;
+    backdrop-filter: blur(8px);
+}
+
+.tag-one {
+    top: 100px;
+    right: 5%;
+}
+
+.tag-two {
+    bottom: 100px;
+    left: 0;
+}
+
+
+/* Trust Section */
+.trust {
+    display: flex;
+    gap: 45px;
+    padding: 24px 9%;
+    align-items: center;
+    border-block: 1px solid #ffffff12;
+    color: #707772;
+    font-size: 12px;
+}
+
+.trust strong {
+    color: #6c726c;
+    letter-spacing: 2px;
+}
+
+
+/* Features Section */
+.features {
+    padding: 115px 9%;
+    text-align: center;
+}
+
+.features h2,
+.story h2,
+.buy h2 {
+    font: 700 clamp(35px, 5vw, 58px) 'Space Grotesk';
+    margin: 15px 0 55px;
+    letter-spacing: -2px;
+}
+
+.features h2 span,
+.story h2 span {
+    color: #7d867c;
+}
+
+
+/* Feature Grid */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+
+.feature-grid article {
+    padding: 30px;
+    border: 1px solid #ffffff13;
+    border-radius: 18px;
+    transition: .3s;
+}
+
+.feature-grid article:hover {
+    transform: translateY(-8px);
+    border-color: #b8e55e66;
+}
+
+
+/* Feature Icons */
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: #b8e52e;
+    color: #16200c;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.feature-icon.green {
+    background: #67d8a4;
+}
+
+.feature-icon.orange {
+    background: #ffb164;
+}
+
+
+/* Feature Text */
+.feature-grid h3 {
+    font: 700 20px 'Space Grotesk';
+}
+
+.feature-grid p,
+.story p {
+    color: #9da39d;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+
+/* Story Section */
+.story {
+    margin: 0 9% 110px;
+    padding: 70px 8%;
+    border-radius: 25px;
+    background: #191e1b;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.story h2 {
+    margin: 15px 0 20px;
+}
+
+
+/* Story Artwork */
+.story-art {
+    font: 700 120px 'Space Grotesk';
+    color: #b8e55e;
+    letter-spacing: -12px;
+}
+
+.story-art span {
+    color: #fff;
+}
+
+
+/* Text Link */
+.text-link {
+    color: #b8e55e;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+
+/* Buy Section */
+.buy {
+    text-align: center;
+    padding: 105px 20px;
+    background: #b8e55e;
+    color: #101313;
+}
+
+.buy .kicker {
+    color: #426218;
+}
+
+.buy h2 {
+    margin-bottom: 12px;
+}
+
+.buy p {
+    margin-bottom: 30px;
+}
+
+.buy .primary {
+    background: #101313;
+    color: #fff;
+}
+
+.buy .primary:hover {
+    background: #242d20;
+}
+
+
+/* Footer */
+footer {
+    padding: 30px 6%;
+    display: flex;
+    justify-content: space-between;
+    color: #7d847e;
+    font-size: 12px;
+}
+
+footer strong {
+    color: #fff;
+    font-size: 18px;
+}
+
+footer a {
+    color: #b8e55e;
+    text-decoration: none;
+}
+
+
+/* Toast Notification */
+#toast {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #b8e55e;
+    color: #101313;
+    padding: 14px 18px;
+    border-radius: 12px;
+    font-weight: 700;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: .3s;
+    z-index: 8;
+}
+
+#toast.show {
+    opacity: 1;
+    transform: none;
+}
+
+
+/* Animations */
+@keyframes float {
+    50% {
+        transform: translateY(-18px) rotate(2deg);
+    }
+}
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.08);
+        opacity: .7;
+    }
+}
+
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    header {
+        padding: 0 5%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 70px 7%;
+        text-align: center;
+    }
+
+    .lead {
+        margin: auto;
+    }
+
+    .actions,
+    .rating {
+        justify-content: center;
+    }
+
+    .product-stage {
+        height: 370px;
+    }
+
+    .trust {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .features {
+        padding: 80px 7%;
+    }
+
+    .feature-grid,
+    .story {
+        grid-template-columns: 1fr;
+    }
+
+    .story {
+        margin: 0 5% 70px;
+        padding: 40px 8%;
+    }
+
+    .story-art {
+        font-size: 70px;
+        text-align: center;
+    }
+
+    .buy {
+        padding: 80px 15px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+}
+```
